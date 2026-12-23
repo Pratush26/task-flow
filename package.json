@@ -4,7 +4,11 @@
 	"description": "Taskflow — Express 5, TypeScript, and Drizzle ORM REST API",
 	"main": "server.js",
 	"scripts": {
-		"dev": "tsx watch src/server.ts"
+		"dev": "tsx watch src/server.ts",
+		"check": "biome check",
+		"check:write": "biome check --write",
+		"lint": "biome lint",
+		"format": "biome format --write"
 	},
 	"dependencies": {
 		"cookie-parser": "^1.4.7",
