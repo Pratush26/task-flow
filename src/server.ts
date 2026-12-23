@@ -1,7 +1,7 @@
 import { app } from "./app"
 import { env } from "./config/env"
 
-const bootstrap = async () => {
+const main = async () => {
 	app.listen(env.PORT, (err) => {
 		if (err) {
 			console.error("Failed to start server:", err)
@@ -11,4 +11,4 @@ const bootstrap = async () => {
 	})
 }
 
-bootstrap()
+main()
