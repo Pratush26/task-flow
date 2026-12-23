@@ -2,12 +2,12 @@ import { app } from "./app"
 import { env } from "./config/env"
 
 const main = async () => {
-	app.listen(env.PORT, (err) => {
+	app.listen(env.port, (err) => {
 		if (err) {
 			console.error("Failed to start server:", err)
 			process.exit(1)
 		}
-		console.log(`Server running on http://localhost:${env.PORT}`)
+		console.log(`Server running on http://localhost:${env.port}`)
 	})
 }
 
