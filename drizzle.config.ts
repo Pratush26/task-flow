@@ -1,0 +1,12 @@
+import "dotenv"
+import { defineConfig } from "drizzle-kit";
+
+export default defineConfig({
+  dialect: "postgresql",
+  schema: "./src/db/schema",
+  out: "./drizzle",
+  dbCredentials: {
+    // biome-ignore lint: db_url is definately a string
+    url: process.env.DATABASE_URL!
+  }
+});
